@@ -1,0 +1,17 @@
+1.Data structure?
+    Data structure is a way of organizing and storing data so it can be used efficiently. Mainly fout built in Data structure : List [], Tuple (), set {}, Dict {}
+
+2.List?
+    A list is an ordered and mutable collection of elements in Python. It allows duplicate values and can store different data types. Lists are created using square brackets [].
+
+3.Python?
+    A tuple is an ordered and immutable collection of elements in Python. It allows duplicate values and can store different data types. Tuples are created using parentheses ().
+
+4.Python?
+    A set is an unordered collection of unique elements in Python. It does not allow duplicate values, and it is created using curly braces {}.
+
+5.Dictionary?
+    A dictionary is an unordered collection of key-value pairs in Python. It stores data in the form of keys and values, where each key must be unique. Dictionaries are created using curly braces {}.
+
+6.Lambda function?
+    A lambda function is a small anonymous function is defined using the lambda keyword. create quick and custom logic function it can assist with map, filter, sort and also dynamic & flexibility
