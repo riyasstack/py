@@ -15,3 +15,30 @@
 
 6.Lambda function?
     A lambda function is a small anonymous function is defined using the lambda keyword. create quick and custom logic function it can assist with map, filter, sort and also dynamic & flexibility
+
+7.Functions?
+    A function is a block of reusable code that performs a specific task. It helps reduce code repetition, improve code readability, and organize programs efficiently. In Python, functions are defined using the def keyword.
+    1.Built-in-function:
+        come with python - print(), len(), str(), input(), type(), bool()
+
+    2.library:
+        ~ standard library
+            written by python team - import, call them
+        
+        ~ External library
+            witten by community - install, import, use themm ex: Pandas, Numpy
+    
+    3.User defined Function - custom function
+        Functios Golden Rule refer *Guide
+        Two main parts - Function Definition, Function Calls
+
+
+8.Function Patameter?
+    Names used in function definition that describe what data the function expects
+
+9. function arguments?
+
+
+
+
+
