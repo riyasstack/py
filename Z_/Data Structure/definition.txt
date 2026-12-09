@@ -39,6 +39,41 @@
 9. function arguments?
 
 
+10. What is OOps?
+    OOps - Object Oriented Programming
+    A way to organize your code into objects 
+    Object = data + Functions
+
+    3 ways to program:
+        Procedural - one step after other
+        Functional - from input to output
+        Object-oriented - An object and all it needs
+
+    Why OOPs:
+
+    When to use OOPs:
+
+    How to Use OOps:
+        Syntax:
+            1.Create Class
+                class ClassName:
+                    def
+                    if
+                    consition anything!
+            2.Create Object
+                Variable = ClassName()
+            3.Usage
+                variable.attribute = value
+                variable.method()
+
+
+
+
+
+     
+
+
+
 
 
 
